@@ -1,0 +1,144 @@
+/* Granny's Pies stylesheet */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #f7f1e6;
+    color: #333;
+    font-family: Georgia, Garamond, serif;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    background: #ffffff;
+    padding: 1rem 2rem;
+    border-bottom: 2px solid #d7c8b6;
+}
+
+.brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #3c623a;
+}
+
+nav {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #3c623a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 2rem;
+}
+
+.hero {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.8rem;
+    color: #5d5a4a;
+}
+
+.hero p {
+    margin: 0.8rem 0;
+    font-size: 1.05rem;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.9rem 1.8rem;
+    background: #3c623a;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.button:hover {
+    background: #34522f;
+}
+
+article {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+article h1,
+article h2 {
+    color: #5d5a4a;
+}
+
+article img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 1rem auto;
+    border: 1px solid #d7c8b6;
+}
+
+.recipe-meta,
+article ul {
+    margin: 1rem 0 1.5rem 1.5rem;
+    padding: 0;
+}
+
+.recipe-meta li,
+article ul li {
+    margin: 0.4rem 0;
+}
+
+article ol {
+    margin: 0 0 1.5rem 1.5rem;
+}
+
+.comment {
+    background-color: #fff8cc;
+    border: 1px solid #e0d39c;
+    padding: 1rem;
+    margin: 1rem 0;
+    font-style: italic;
+}
+
+.validations {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin: 1rem 0;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem 2rem 2rem;
+    color: #5d5a4a;
+}
+
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+}
